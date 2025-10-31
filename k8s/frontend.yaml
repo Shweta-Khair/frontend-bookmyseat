@@ -47,7 +47,7 @@ metadata:
   labels:
     app: frontend-service
 spec:
-  type: ClusterIP   # Change to NodePort or LoadBalancer if you want external access
+  type: LoadBalancer   # Change to NodePort or LoadBalancer if you want external access
   selector:
     app: frontend-service
   ports:
